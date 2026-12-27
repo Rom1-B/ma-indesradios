@@ -1,7 +1,7 @@
 {
   "manifest": {
     "name": "Les Indés Radios",
-    "description": "Listen to OÜI FM and other independent French radios of Les Indés Radios, web radios included, with the song on air and its cover."
+    "description": "Listen to OÜI FM and other independent French radios of Les Indés Radios, web radios included, with the song on air and its cover. The stream addresses come from Radio Browser, a public community directory."
   },
   "config_entries": {
     "radios": {
@@ -12,7 +12,7 @@
   "setup_flow": {
     "user": {
       "title": "Choose your radios",
-      "description": "Each radio is listed by the address of its website. A program without a public stream is left out."
+      "description": "Each radio is listed by the address of its website. The names of the selected radios are looked up on Radio Browser (radio-browser.info), a public community directory, to find their streams. A program that is not listed there is left out."
     },
     "abort": {
       "cannot_connect": "The list of radios could not be loaded. Try again later."

@@ -3,7 +3,7 @@
   "domain": "indesradios",
   "stage": "alpha",
   "name": "Les Indés Radios",
-  "description": "Listen to OÜI FM and other independent French radios of Les Indés Radios, web radios included, with the song on air and its cover.",
+  "description": "Listen to OÜI FM and other independent French radios of Les Indés Radios, web radios included, with the song on air and its cover. The stream addresses come from Radio Browser, a public community directory.",
   "codeowners": ["@Rom1-B"],
   "provides": ["radio"],
   "requirements": [],
