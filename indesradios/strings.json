@@ -1,0 +1,21 @@
+{
+  "manifest": {
+    "name": "Les Indés Radios",
+    "description": "Listen to OÜI FM and other independent French radios of Les Indés Radios, web radios included, with the song on air and its cover."
+  },
+  "config_entries": {
+    "radios": {
+      "label": "Radios",
+      "description": "The main program and the web radios of each selected radio are added to your library."
+    }
+  },
+  "setup_flow": {
+    "user": {
+      "title": "Choose your radios",
+      "description": "Each radio is listed by the address of its website. A program without a public stream is left out."
+    },
+    "abort": {
+      "cannot_connect": "The list of radios could not be loaded. Try again later."
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "manifest": {
+    "name": "Les Indés Radios",
+    "description": "Écoutez OÜI FM et d'autres radios indépendantes des Indés Radios, webradios comprises, avec le titre en cours et sa pochette."
+  },
+  "config_entries": {
+    "radios": {
+      "label": "Radios",
+      "description": "Le programme principal et les webradios de chaque radio choisie sont ajoutés à votre bibliothèque."
+    }
+  },
+  "setup_flow": {
+    "user": {
+      "title": "Choisissez vos radios",
+      "description": "Chaque radio est désignée par l'adresse de son site. Un programme sans flux public n'est pas proposé."
+    },
+    "abort": {
+      "cannot_connect": "La liste des radios n'a pas pu être chargée. Réessayez plus tard."
+    }
+  }
+}
